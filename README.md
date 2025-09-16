@@ -1,6 +1,6 @@
 # (Wise Optimization) Formula 1 Racing Analytics Project
 
-This project was completed successfully in 2025 and did not lead to a next interview.
+This project was completed successfully in 2025 and did not lead to a next interview. 
 
 # Wise Optimization - Project - Rohan Kotwani
 
